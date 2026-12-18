@@ -1,0 +1,9 @@
+,Adam
+endpoint_iou,1.0
+smooth_mean,0.16741791117249552
+smooth_max,0.35579196217494086
+dip_ratio,1.0
+step_uniformity,0.031210702533523243
+valid_frac,1.0
+sharp_min,0.9006198445955912
+cycle_iou,0.9642946273491407

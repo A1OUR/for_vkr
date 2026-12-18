@@ -1,0 +1,9 @@
+{
+  "checkpoint": "lab4_final/heightmap_vae_best.pth",
+  "best_optimizer": "Adam",
+  "latent_dim": 64,
+  "grid_size": 12,
+  "max_height": 10,
+  "n_samples": 3000,
+  "artifacts_out": "lab4_restored"
+}

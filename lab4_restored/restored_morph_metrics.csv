@@ -1,0 +1,2 @@
+endpoint_iou,smooth_mean,smooth_max,dip_ratio,step_uniformity,valid_frac,sharp_min,cycle_iou
+1.0,0.16741791117249552,0.35579196217494086,1.0,0.031210702533523243,1.0,0.9006198445955912,0.9642946273491407
